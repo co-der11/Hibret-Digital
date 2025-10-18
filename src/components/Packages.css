@@ -1,0 +1,169 @@
+.packages {
+  padding: 5rem 0;
+  background: #f8f9fa;
+}
+
+.packages-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.package-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.package-card:nth-child(1) { animation-delay: 0.1s; }
+.package-card:nth-child(2) { animation-delay: 0.2s; }
+.package-card:nth-child(3) { animation-delay: 0.3s; }
+
+.package-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 74, 173, 0.15);
+}
+
+.package-card.popular {
+  border-color: #00B894;
+  transform: scale(1.05);
+}
+
+.package-card.popular:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+.popular-badge {
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #00B894, #004AAD);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.package-name {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #004AAD;
+  margin-bottom: 1.5rem;
+}
+
+.package-price {
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.currency {
+  font-size: 1.2rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #004AAD;
+}
+
+.period {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.package-features {
+  list-style: none;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.package-features li {
+  padding: 0.5rem 0;
+  color: #666;
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.package-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #00B894;
+  font-weight: bold;
+}
+
+.package-btn {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .packages {
+    padding: 3rem 0;
+  }
+  
+  .packages-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  
+  .package-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .package-card.popular {
+    transform: none;
+  }
+  
+  .package-card.popular:hover {
+    transform: translateY(-10px);
+  }
+  
+  .package-name {
+    font-size: 1.3rem;
+  }
+  
+  .price {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .package-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .package-name {
+    font-size: 1.2rem;
+  }
+  
+  .price {
+    font-size: 2rem;
+  }
+  
+  .package-btn {
+    padding: 0.8rem;
+    font-size: 1rem;
+  }
+}
+
+
